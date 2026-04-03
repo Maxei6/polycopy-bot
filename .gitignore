@@ -1,0 +1,1 @@
+># ===========================================\n# PolyCopy - Polymarket Copy Trading Bot\n# Git Ignore File\n# ===========================================\n\n# Environment files (NEVER commit!)\n.env\n.env.local\n.env.*.local\n\n# Python\n__pycache__/\n*.py[cod
